@@ -60,19 +60,29 @@ CricketTournamentJava/
 
 ## How to Compile and Run
 
-1. Install the Java Development Kit (JDK).
-2. Open PowerShell or Command Prompt in the project root directory.
-3. Compile the Java files:
+### Step 1: Open PowerShell
+
+Open PowerShell in the project directory.
+
+### Step 2: Navigate to the project folder
+
+```powershell
+cd "Folder Path"
+```
+
+### Step 3: Compile the Java files
 
 ```powershell
 javac -d out (Get-ChildItem .\src\cricket\*.java).FullName
 ```
 
-4. Run the application:
+### Step 4: Run the application
 
 ```powershell
 java -cp out cricket.Main
 ```
+
+**Note:** If you are using another computer, change the folder path in Step 2 to the location where you downloaded or extracted the project. Make sure the Java JDK is installed.
 
 ## Application Menu
 
@@ -91,9 +101,3 @@ The application provides the following menu options:
 **Project Type:** Java OOP Micro-Project
 
 Developed using concepts covered in Java Modules 1–5.
-
-##Command line for running the code
-
-cd "Folder path"
-javac -d out (Get-ChildItem .\src\cricket\*.java).FullName
-java -cp out cricket.Main
