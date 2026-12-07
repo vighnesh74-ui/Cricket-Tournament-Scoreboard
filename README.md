@@ -91,3 +91,8 @@ The application provides the following menu options:
 **Project Type:** Java OOP Micro-Project
 
 Developed using concepts covered in Java Modules 1–5.
+
+##C    ommand line for running the code
+cd "Folder path"
+javac -d out (Get-ChildItem .\src\cricket\*.java).FullName
+java -cp out cricket.Main
