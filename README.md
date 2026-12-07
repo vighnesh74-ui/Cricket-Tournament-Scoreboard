@@ -1,47 +1,93 @@
-# Cricket_Tournament_engine
-Project type
-Console-based Java micro-project. No frameworks, database, or collection classes.
+# Cricket Tournament Match Scoreboard & Points Table Engine
 
-Requirements
-JDK installed
-Any Java IDE (Eclipse, IntelliJ IDEA, or VS Code with Java support), or command line
-Run using command line
-Open a terminal in the project folder and run:
+## Project Description
+The Cricket Tournament Match Scoreboard & Points Table Engine is a Java-based console application developed to manage cricket tournament teams, record match scores, calculate match results, and display the tournament points table.
 
-javac -d out src/cricket/*.java
+This project demonstrates Object-Oriented Programming (OOP) concepts using Java.
+
+## Features
+- Add new teams to the tournament
+- Display the list of participating teams
+- Record cricket match scores
+- Validate team names and match overs
+- Calculate match results
+- Maintain team points and statistics
+- Display the tournament points table
+- Calculate Net Run Rate (NRR)
+- Handle invalid inputs and exceptions
+
+## Java Concepts Used
+- Classes and Objects
+- Constructors and Methods
+- Method Overloading
+- Inheritance
+- Method Overriding
+- Abstract Classes
+- Interfaces
+- Exception Handling
+- Multithreading
+- Enumerations (Enums)
+- Generics
+- Arrays and Control Statements
+
+## Technologies Used
+- **Programming Language:** Java
+- **Interface:** Console-based
+- **Data Storage:** Fixed-size arrays
+- **IDE:** Any Java-supported IDE
+
+## Project Structure
+
+```text
+CricketTournamentJava/
+└── src/
+    └── cricket/
+        ├── Main.java
+        ├── Team.java
+        ├── Tournament.java
+        ├── CricketMatch.java
+        ├── LeagueMatch.java
+        ├── Scorecard.java
+        ├── PointsTable.java
+        ├── MatchSimulation.java
+        ├── MatchRecord.java
+        ├── TournamentMember.java
+        ├── Displayable.java
+        ├── MatchStatus.java
+        ├── MatchResult.java
+        └── InvalidScoreException.java
+```
+
+## How to Compile and Run
+
+1. Install the Java Development Kit (JDK).
+2. Open PowerShell or Command Prompt in the project root directory.
+3. Compile the Java files:
+
+```powershell
+javac -d out (Get-ChildItem .\src\cricket\*.java).FullName
+```
+
+4. Run the application:
+
+```powershell
 java -cp out cricket.Main
-Project features
-Stores a fixed number of teams and matches using arrays.
-Records runs, wickets, and overs for both teams.
-Calculates the winner or a tie.
-Awards 2 points for a win, 1 point for a tie, and 0 points for a loss.
-Calculates a simplified tournament Net Run Rate (total run rate for minus total run rate against).
-Displays match scorecards and a points table.
-Demonstrates two match simulations using Java threads.
-Demonstrates a custom exception for invalid score input.
-Important assumptions
-This is a learning micro-project, not a complete professional cricket scoring system.
-It uses a fixed maximum of 10 teams and 20 matches.
-It models a 20-over match.
-Overs are stored as double values. For this project, NRR is calculated using the supplied overs as decimal values; it does not separately convert cricket ball notation such as 19.4 into balls.
-The sample tournament data is written in Main.java so the project can run without introducing input-handling topics not explicitly listed in the syllabus.
-Java syllabus mapping
-Module	Concepts used	Source files
-1	Variables, arrays, operators, if-else, loops	Team, Scorecard, PointsTable, Tournament
-2	Classes, objects, constructors, methods, overloading, static, final	Team, Scorecard, Tournament
-3	Inheritance, super, overriding, abstract class, interface, package	TournamentMember, Team, CricketMatch, LeagueMatch, Displayable
-4	Custom exception, try-catch, multithreading, start(), join()	InvalidScoreException, Scorecard, MatchSimulation, Main
-5	Enum, values(), valueOf(), wrappers, autoboxing/unboxing, generics	MatchStatus, MatchResult, Main, MatchRecord
-Files
-Main.java - program entry point and sample tournament
-Team.java - team details and tournament statistics
-Scorecard.java - runs, wickets, overs, and validation
-CricketMatch.java - abstract match class
-LeagueMatch.java - match-result calculation
-PointsTable.java - ranking and points-table display
-Tournament.java - fixed-size tournament storage
-MatchSimulation.java - thread-based match simulation
-MatchRecord.java - generic class with two type parameters
-MatchStatus.java, MatchResult.java - enumerations
-InvalidScoreException.java - user-defined exception
-Displayable.java, TournamentMember.java - interface and abstract base class
+```
+
+## Application Menu
+
+The application provides the following menu options:
+
+1. Add Team
+2. List Teams
+3. Record Match
+4. View Points Table
+5. Exit
+
+## Academic Project
+
+**Course:** Object-Oriented Programming with Java  
+**Course Code:** 1BCS302  
+**Project Type:** Java OOP Micro-Project
+
+Developed using concepts covered in Java Modules 1–5.
